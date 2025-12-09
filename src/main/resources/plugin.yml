@@ -1,0 +1,19 @@
+name: CasinoPro
+main: me.xkame12.casino.CasinoPlugin
+version: 1.0.0
+api-version: 1.19
+author: xKame12
+depend: [Vault]
+
+commands:
+  casino:
+    description: Otwiera GUI kasyna
+    usage: /casino
+    aliases: [kasyno]
+    permission: casinopro.use
+
+permissions:
+  casinopro.use:
+    default: true
+  casinopro.admin:
+    default: op
